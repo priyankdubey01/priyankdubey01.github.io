@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://priyankdubey01.github.io/sitemap.xml
